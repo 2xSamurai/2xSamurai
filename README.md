@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Deepak Vijayan 👋
 
-<!--
-**2xSamurai/2xSamurai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer with experience building mobile and web applications.
 
-Here are some ideas to get you started:
+I've spent the last 11 years working across different areas of software development, from WordPress and web development to hybrid mobile applications and React Native. My primary focus today is building and maintaining cross-platform mobile applications for Android and iOS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+- **Mobile:** React Native, JavaScript
+- **Web:** React, Next.js, HTML, CSS
+- **CMS:** WordPress, PHP
+- **State Management:** Zustand, Redux
+- **Integrations:** REST APIs, gRPC, WebSockets
+- **Tools:** Git, Android Studio, Xcode
+
+### What I've worked on
+
+My experience includes building mobile applications from scratch, modernising existing applications, integrating backend services, handling platform-specific requirements and maintaining applications through framework upgrades.
+
+I've also worked on web platforms, custom WordPress themes and frontend development.
+
+### Find me elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/deepakvijayan/)
+- [Portfolio](https://www.deepakvijayan.com/)
+- Email: heydeepakvijayan@gmail.com
